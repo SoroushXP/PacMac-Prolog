@@ -1,0 +1,31 @@
+# SWI-Prolog compiled files
+*.qlf
+*.prc
+
+# Prolog temporary/backup files
+*~
+*.bak
+*.plt
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+# Log files
+*.log
+
